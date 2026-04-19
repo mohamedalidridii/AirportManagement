@@ -1,0 +1,128 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/medalydridi/projects/AirportManagement/AirplaneManagement/AirplaneManagement.csproj": {}
+  },
+  "projects": {
+    "/home/medalydridi/projects/AirportManagement/AirplaneManagement/AirplaneManagement.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/medalydridi/projects/AirportManagement/AirplaneManagement/AirplaneManagement.csproj",
+        "projectName": "AirplaneManagement",
+        "projectPath": "/home/medalydridi/projects/AirportManagement/AirplaneManagement/AirplaneManagement.csproj",
+        "packagesPath": "/home/medalydridi/.nuget/packages/",
+        "outputPath": "/home/medalydridi/projects/AirportManagement/AirplaneManagement/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/medalydridi/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/medalydridi/projects/AirportManagement/ApplicationCore/ApplicationCore.csproj": {
+                "projectPath": "/home/medalydridi/projects/AirportManagement/ApplicationCore/ApplicationCore.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/medalydridi/.dotnet/sdk/8.0.419/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/medalydridi/projects/AirportManagement/ApplicationCore/ApplicationCore.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/medalydridi/projects/AirportManagement/ApplicationCore/ApplicationCore.csproj",
+        "projectName": "ApplicationCore",
+        "projectPath": "/home/medalydridi/projects/AirportManagement/ApplicationCore/ApplicationCore.csproj",
+        "packagesPath": "/home/medalydridi/.nuget/packages/",
+        "outputPath": "/home/medalydridi/projects/AirportManagement/ApplicationCore/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/medalydridi/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/medalydridi/.dotnet/sdk/8.0.419/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

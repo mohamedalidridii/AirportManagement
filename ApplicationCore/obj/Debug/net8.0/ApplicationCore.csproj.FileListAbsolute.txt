@@ -1,0 +1,11 @@
+/home/medalydridi/projects/AirportManagement/ApplicationCore/obj/Debug/net8.0/ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+/home/medalydridi/projects/AirportManagement/ApplicationCore/obj/Debug/net8.0/ApplicationCore.AssemblyInfoInputs.cache
+/home/medalydridi/projects/AirportManagement/ApplicationCore/obj/Debug/net8.0/ApplicationCore.AssemblyInfo.cs
+/home/medalydridi/projects/AirportManagement/ApplicationCore/obj/Debug/net8.0/ApplicationCore.csproj.CoreCompileInputs.cache
+/home/medalydridi/projects/AirportManagement/ApplicationCore/bin/Debug/net8.0/ApplicationCore.deps.json
+/home/medalydridi/projects/AirportManagement/ApplicationCore/bin/Debug/net8.0/ApplicationCore.dll
+/home/medalydridi/projects/AirportManagement/ApplicationCore/bin/Debug/net8.0/ApplicationCore.pdb
+/home/medalydridi/projects/AirportManagement/ApplicationCore/obj/Debug/net8.0/ApplicationCore.dll
+/home/medalydridi/projects/AirportManagement/ApplicationCore/obj/Debug/net8.0/refint/ApplicationCore.dll
+/home/medalydridi/projects/AirportManagement/ApplicationCore/obj/Debug/net8.0/ApplicationCore.pdb
+/home/medalydridi/projects/AirportManagement/ApplicationCore/obj/Debug/net8.0/ref/ApplicationCore.dll
