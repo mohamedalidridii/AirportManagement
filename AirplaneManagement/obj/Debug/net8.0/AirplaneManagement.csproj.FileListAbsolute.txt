@@ -16,3 +16,4 @@
 /home/medalydridi/projects/AirportManagement/AirplaneManagement/obj/Debug/net8.0/AirplaneManagement.pdb
 /home/medalydridi/projects/AirportManagement/AirplaneManagement/obj/Debug/net8.0/AirplaneManagement.genruntimeconfig.cache
 /home/medalydridi/projects/AirportManagement/AirplaneManagement/obj/Debug/net8.0/ref/AirplaneManagement.dll
+/home/medalydridi/projects/AirportManagement/AirplaneManagement/obj/Debug/net8.0/AirplaneManagement.sourcelink.json

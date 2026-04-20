@@ -1,6 +1,7 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
 using ApplicationCore.Domain;
+using ApplicationCore.Service;
 
 Plane plane1 = new Plane();
 plane1.PlaneType = PlaneType.Airbus;
@@ -97,3 +98,12 @@ foreach (var t in results)
 Console.WriteLine("**********************");
 Console.WriteLine("**********************");
 service.DestinationGroupedFlights();
+
+Passenger p3 = new Passenger
+{
+    FirstName= "mohamed",
+    LastName= "dridi"
+};
+p3.UpperFullName();
+
+Console.WriteLine(p3.FirstName + " " + p3.LastName);

@@ -37,7 +37,7 @@ public class Passenger
     {
         
     }
-
+    
     public virtual void PassengerType()
     {
         Console.WriteLine("I'm a passenger");
