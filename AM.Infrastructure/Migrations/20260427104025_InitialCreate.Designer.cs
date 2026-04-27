@@ -11,7 +11,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace AM.Infrastructure.Migrations
 {
     [DbContext(typeof(AMContext))]
-    [Migration("20260427101215_InitialCreate")]
+    [Migration("20260427104025_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
@@ -43,21 +43,21 @@ namespace AM.Infrastructure.Migrations
                     b.Property<DateTime>("FlightDate")
                         .HasColumnType("TEXT");
 
-                    b.Property<int>("PlaneId")
+                    b.Property<int>("PlaneFk")
                         .HasColumnType("INTEGER");
 
                     b.HasKey("FlightId");
 
-                    b.HasIndex("PlaneId");
+                    b.HasIndex("PlaneFk");
 
                     b.ToTable("Flights");
                 });
 
             modelBuilder.Entity("ApplicationCore.Domain.Passenger", b =>
                 {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("INTEGER");
+                    b.Property<string>("PassengerNumber")
+                        .HasMaxLength(7)
+                        .HasColumnType("TEXT");
 
                     b.Property<DateTime>("BirthDate")
                         .HasColumnType("TEXT");
@@ -73,13 +73,13 @@ namespace AM.Infrastructure.Migrations
 
                     b.Property<string>("FirstName")
                         .IsRequired()
+                        .HasMaxLength(25)
                         .HasColumnType("TEXT");
+
+                    b.Property<int>("Id")
+                        .HasColumnType("INTEGER");
 
                     b.Property<string>("LastName")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.Property<string>("PassengerNumber")
                         .IsRequired()
                         .HasColumnType("TEXT");
 
@@ -90,7 +90,7 @@ namespace AM.Infrastructure.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
-                    b.HasKey("Id");
+                    b.HasKey("PassengerNumber");
 
                     b.HasIndex("PlaneId");
 
@@ -126,12 +126,12 @@ namespace AM.Infrastructure.Migrations
                     b.Property<int>("FlightsFlightId")
                         .HasColumnType("INTEGER");
 
-                    b.Property<int>("PassengersId")
-                        .HasColumnType("INTEGER");
+                    b.Property<string>("PassengersPassengerNumber")
+                        .HasColumnType("TEXT");
 
-                    b.HasKey("FlightsFlightId", "PassengersId");
+                    b.HasKey("FlightsFlightId", "PassengersPassengerNumber");
 
-                    b.HasIndex("PassengersId");
+                    b.HasIndex("PassengersPassengerNumber");
 
                     b.ToTable("FlightPassenger");
                 });
@@ -172,7 +172,7 @@ namespace AM.Infrastructure.Migrations
                 {
                     b.HasOne("ApplicationCore.Domain.Plane", "Plane")
                         .WithMany("Filights")
-                        .HasForeignKey("PlaneId")
+                        .HasForeignKey("PlaneFk")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
@@ -196,7 +196,7 @@ namespace AM.Infrastructure.Migrations
 
                     b.HasOne("ApplicationCore.Domain.Passenger", null)
                         .WithMany()
-                        .HasForeignKey("PassengersId")
+                        .HasForeignKey("PassengersPassengerNumber")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
                 });

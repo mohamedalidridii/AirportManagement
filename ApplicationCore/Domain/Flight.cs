@@ -1,3 +1,5 @@
+using System.ComponentModel.DataAnnotations.Schema;
+
 namespace ApplicationCore.Domain;
 
 public class Flight
@@ -8,7 +10,11 @@ public class Flight
     public DateTime EffectiveArrival { get; set; }
     public int EstimatedDuration { get; set; }
     public DateTime FlightDate  { get; set; }
-    public Plane Plane { get; set; }
+    
+    [ForeignKey("Plane")]
+    public int PlaneFk { get; set; }
+    public virtual Plane Plane { get; set; }
+    
     public ICollection<Passenger> Passengers { get; set; } = new List<Passenger>();
     public override string ToString()
     {

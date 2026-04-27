@@ -37,14 +37,14 @@ namespace AM.Infrastructure.Migrations
                     EffectiveArrival = table.Column<DateTime>(type: "TEXT", nullable: false),
                     EstimatedDuration = table.Column<int>(type: "INTEGER", nullable: false),
                     FlightDate = table.Column<DateTime>(type: "TEXT", nullable: false),
-                    PlaneId = table.Column<int>(type: "INTEGER", nullable: false)
+                    PlaneFk = table.Column<int>(type: "INTEGER", nullable: false)
                 },
                 constraints: table =>
                 {
                     table.PrimaryKey("PK_Flights", x => x.FlightId);
                     table.ForeignKey(
-                        name: "FK_Flights_Plane_PlaneId",
-                        column: x => x.PlaneId,
+                        name: "FK_Flights_Plane_PlaneFk",
+                        column: x => x.PlaneFk,
                         principalTable: "Plane",
                         principalColumn: "PlaneId",
                         onDelete: ReferentialAction.Cascade);
@@ -54,13 +54,12 @@ namespace AM.Infrastructure.Migrations
                 name: "Passengers",
                 columns: table => new
                 {
-                    Id = table.Column<int>(type: "INTEGER", nullable: false)
-                        .Annotation("Sqlite:Autoincrement", true),
+                    PassengerNumber = table.Column<string>(type: "TEXT", maxLength: 7, nullable: false),
+                    Id = table.Column<int>(type: "INTEGER", nullable: false),
                     BirthDate = table.Column<DateTime>(type: "TEXT", nullable: false),
-                    FirstName = table.Column<string>(type: "TEXT", nullable: false),
+                    FirstName = table.Column<string>(type: "TEXT", maxLength: 25, nullable: false),
                     LastName = table.Column<string>(type: "TEXT", nullable: false),
                     Email = table.Column<string>(type: "TEXT", nullable: false),
-                    PassengerNumber = table.Column<string>(type: "TEXT", nullable: false),
                     TelNumber = table.Column<string>(type: "TEXT", nullable: false),
                     Discriminator = table.Column<string>(type: "TEXT", maxLength: 13, nullable: false),
                     PlaneId = table.Column<int>(type: "INTEGER", nullable: true),
@@ -72,7 +71,7 @@ namespace AM.Infrastructure.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_Passengers", x => x.Id);
+                    table.PrimaryKey("PK_Passengers", x => x.PassengerNumber);
                     table.ForeignKey(
                         name: "FK_Passengers_Plane_PlaneId",
                         column: x => x.PlaneId,
@@ -85,11 +84,11 @@ namespace AM.Infrastructure.Migrations
                 columns: table => new
                 {
                     FlightsFlightId = table.Column<int>(type: "INTEGER", nullable: false),
-                    PassengersId = table.Column<int>(type: "INTEGER", nullable: false)
+                    PassengersPassengerNumber = table.Column<string>(type: "TEXT", nullable: false)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_FlightPassenger", x => new { x.FlightsFlightId, x.PassengersId });
+                    table.PrimaryKey("PK_FlightPassenger", x => new { x.FlightsFlightId, x.PassengersPassengerNumber });
                     table.ForeignKey(
                         name: "FK_FlightPassenger_Flights_FlightsFlightId",
                         column: x => x.FlightsFlightId,
@@ -97,22 +96,22 @@ namespace AM.Infrastructure.Migrations
                         principalColumn: "FlightId",
                         onDelete: ReferentialAction.Cascade);
                     table.ForeignKey(
-                        name: "FK_FlightPassenger_Passengers_PassengersId",
-                        column: x => x.PassengersId,
+                        name: "FK_FlightPassenger_Passengers_PassengersPassengerNumber",
+                        column: x => x.PassengersPassengerNumber,
                         principalTable: "Passengers",
-                        principalColumn: "Id",
+                        principalColumn: "PassengerNumber",
                         onDelete: ReferentialAction.Cascade);
                 });
 
             migrationBuilder.CreateIndex(
-                name: "IX_FlightPassenger_PassengersId",
+                name: "IX_FlightPassenger_PassengersPassengerNumber",
                 table: "FlightPassenger",
-                column: "PassengersId");
+                column: "PassengersPassengerNumber");
 
             migrationBuilder.CreateIndex(
-                name: "IX_Flights_PlaneId",
+                name: "IX_Flights_PlaneFk",
                 table: "Flights",
-                column: "PlaneId");
+                column: "PlaneFk");
 
             migrationBuilder.CreateIndex(
                 name: "IX_Passengers_PlaneId",

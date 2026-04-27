@@ -17,7 +17,6 @@ public class Passenger
     [Key]
     [StringLength(7, ErrorMessage = "Passenger Name must be 7 characters or less")]
     public string PassengerNumber { get; set; }
-    [type]
     public string TelNumber { get; set; }
     public ICollection<Flight> Flights { get; set; }
 
