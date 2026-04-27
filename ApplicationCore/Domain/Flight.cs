@@ -10,7 +10,6 @@ public class Flight
     public DateTime FlightDate  { get; set; }
     public Plane Plane { get; set; }
     public ICollection<Passenger> Passengers { get; set; } = new List<Passenger>();
-    
     public override string ToString()
     {
         return "Destination: " + Destination + "Departure: " + Departure + "EffectiveArrival: " + EffectiveArrival + "EstimatedDuration: " +  EstimatedDuration;

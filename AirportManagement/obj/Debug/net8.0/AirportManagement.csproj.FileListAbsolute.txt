@@ -1,0 +1,6 @@
+/home/medalydridi/projects/AirportManagement/AirportManagement/obj/Debug/net8.0/AirportManagement.GeneratedMSBuildEditorConfig.editorconfig
+/home/medalydridi/projects/AirportManagement/AirportManagement/obj/Debug/net8.0/AirportManagement.AssemblyInfoInputs.cache
+/home/medalydridi/projects/AirportManagement/AirportManagement/obj/Debug/net8.0/AirportManagement.AssemblyInfo.cs
+/home/medalydridi/projects/AirportManagement/AirportManagement/obj/Debug/net8.0/AirportManagement.csproj.CoreCompileInputs.cache
+/home/medalydridi/projects/AirportManagement/AirportManagement/obj/Debug/net8.0/AirportManagement.sourcelink.json
+/home/medalydridi/projects/AirportManagement/AirportManagement/obj/Debug/net8.0/AirportManagement.csproj.AssemblyReference.cache
